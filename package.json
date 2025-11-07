@@ -1,0 +1,25 @@
+{
+  "name": "automvideo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+  "test:headed": "npx playwright test --headed",
+  "test:allure": "npx playwright test --reporter=allure-playwright",
+  "allure:generate": "npx allure generate ./allure-results --clean -o ./allure-report",
+  "allure:open": "npx allure open ./allure-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.0",
+    "allure-commandline": "^2.34.1",
+    "allure-playwright": "^3.4.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
